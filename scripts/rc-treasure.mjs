@@ -1,4 +1,4 @@
-﻿/** Minimal RC treasure tables copied for standalone module use. */
+/** Minimal RC treasure tables copied for standalone module use. */
 export const COIN_VALUE_GP = Object.freeze({ cp: 0.01, sp: 0.1, ep: 0.2, gp: 1, pp: 5 });
 
 export const TREASURE_TYPES = Object.freeze({

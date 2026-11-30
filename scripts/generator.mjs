@@ -1,4 +1,4 @@
-﻿import { rollTreasureType, rollMagicItem, gemValue, jewelryValue, TREASURE_TYPES } from "./rc-treasure.mjs";
+import { rollTreasureType, rollMagicItem, gemValue, jewelryValue, TREASURE_TYPES } from "./rc-treasure.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 function esc(v){ return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c])); }

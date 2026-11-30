@@ -1,4 +1,4 @@
-﻿.becmi-gen { padding: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.becmi-gen { padding: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
 .becmi-gen .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0.5rem; }
 .becmi-gen label { display:flex; flex-direction:column; font-size:12px; gap:0.2rem; }
 .becmi-gen input, .becmi-gen select, .becmi-gen textarea { width:100%; }

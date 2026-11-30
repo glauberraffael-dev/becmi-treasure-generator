@@ -1,4 +1,4 @@
-﻿# becmi-treasure-generator
+# becmi-treasure-generator
 
 Foundry VTT module for the BECMI (Rules Cyclopedia) system.
 
