@@ -1,0 +1,18 @@
+﻿<form class="becmi-gen">
+  <div class="grid">
+    <label>{{localize "BECMI_TG.type"}}
+      <select name="type">{{#each types}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+    </label>
+    <label>{{localize "BECMI_TG.location"}}
+      <select name="location">{{#each locations}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+    </label>
+    <label>{{localize "BECMI_TG.averageLevel"}}<input type="number" name="averageLevel" min="1" max="36" value="{{averageLevel}}"></label>
+  </div>
+  <div class="actions">
+    <button type="button" data-action="generate"><i class="fas fa-dice"></i> {{localize "BECMI_TG.generate"}}</button>
+    <button type="button" data-action="post"><i class="fas fa-comment"></i> {{localize "BECMI_TG.toChat"}}</button>
+    <button type="button" data-action="create"><i class="fas fa-plus"></i> {{localize "BECMI_TG.createItems"}}</button>
+  </div>
+  <label>{{localize "BECMI_TG.result"}}</label>
+  <div class="result">{{#if text}}{{text}}{{else}}{{localize "BECMI_TG.none"}}{{/if}}</div>
+</form>

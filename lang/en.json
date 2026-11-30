@@ -1,0 +1,15 @@
+﻿{
+  "BECMI_TG.title": "BECMI Treasure Generator",
+  "BECMI_TG.generate": "Generate",
+  "BECMI_TG.toChat": "Post to Chat",
+  "BECMI_TG.createItems": "Create Treasure Items",
+  "BECMI_TG.type": "Treasure Type",
+  "BECMI_TG.location": "Location",
+  "BECMI_TG.lair": "Lair",
+  "BECMI_TG.carried": "Carried",
+  "BECMI_TG.auto": "Auto",
+  "BECMI_TG.averageLevel": "Average party level",
+  "BECMI_TG.result": "Result",
+  "BECMI_TG.none": "None",
+  "BECMI_TG.created": "Created {count} treasure item(s)."
+}

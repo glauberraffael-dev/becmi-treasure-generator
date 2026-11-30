@@ -1,0 +1,9 @@
+﻿.becmi-gen { padding: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.becmi-gen .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0.5rem; }
+.becmi-gen label { display:flex; flex-direction:column; font-size:12px; gap:0.2rem; }
+.becmi-gen input, .becmi-gen select, .becmi-gen textarea { width:100%; }
+.becmi-gen .actions { display:flex; gap:0.5rem; flex-wrap:wrap; }
+.becmi-gen .result { border:1px solid #7a7971; border-radius:4px; padding:0.5rem; background:rgba(0,0,0,0.05); white-space:pre-wrap; font-family:monospace; font-size:12px; max-height:260px; overflow:auto; }
+.becmi-gen-card { padding:0.25rem; }
+.becmi-gen-card h3 { margin:0 0 0.25rem 0; }
+.becmi-gen-card p { margin:0.2rem 0; }
