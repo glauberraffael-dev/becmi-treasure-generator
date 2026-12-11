@@ -162,7 +162,8 @@ class BecmiTreasureGeneratorApp extends HandlebarsApplicationMixin(ApplicationV2
     if (r?.magic?.found) {
       for (let i=0;i<Math.min(r.magic.count,20);i++) {
         const magic = rollMagicItem({});
-        if (magic) await resolveSpellScroll(magic);
+        if (!magic) continue;
+        await resolveSpellScroll(magic);
         this._state.magicItems.push(magic);
       }
     }
@@ -181,6 +182,7 @@ class BecmiTreasureGeneratorApp extends HandlebarsApplicationMixin(ApplicationV2
   static async #post(){
     if (!this._state.result) await this.constructor.#generate.call(this);
     const r=this._state.result;
+    if (!r) return;
     const rows = formatResult(r).split("\n").map(line=>`<p>${esc(line)}</p>`).join("");
     let html = `<div class="becmi-gen-card"><h3>${esc(game.i18n.localize("BECMI_TG.title"))} - ${esc(r.type)}</h3>${rows}`;
     if (this._state.magicItems?.length) html += `<p><strong>Magic</strong><br>${this._state.magicItems.map(m=>esc(`${m?.name}: ${m?.item}${magicDetail(m)?` (${magicDetail(m)})`:""}`)).join("<br>")}</p>`;
