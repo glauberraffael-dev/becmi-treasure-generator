@@ -1,5 +1,5 @@
 {
-    "download":  "https://github.com/glauberraffael-dev/becmi-treasure-generator/releases/download/v0.1.3/becmi-treasure-generator.zip",
+    "download":  "https://github.com/glauberraffael-dev/becmi-treasure-generator/releases/download/v0.2.0/becmi-treasure-generator.zip",
     "id":  "becmi-treasure-generator",
     "manifest":  "https://raw.githubusercontent.com/glauberraffael-dev/becmi-treasure-generator/main/module.json",
     "license":  "MIT",
@@ -8,8 +8,8 @@
                   ],
     "title":  "BECMI Treasure Generator",
     "url":  "https://github.com/glauberraffael-dev/becmi-treasure-generator",
-    "description":  "Random treasure generator for the BECMI Rules Cyclopedia. Rolls treasure types A-V, gems, jewelry, and magic items; posts results to chat and can create treasure items.",
-    "version":  "0.1.3",
+    "description":  "Random treasure generator for the BECMI Rules Cyclopedia. Rolls treasure types A-V, gems, jewelry and real magic items, can add coins to the selected actor, and creates treasure documents from chat cards.",
+    "version":  "0.2.0",
     "authors":  [
                     {
                         "name":  "Local conversion"
@@ -31,6 +31,11 @@
                           "lang":  "en",
                           "path":  "lang/en.json",
                           "name":  "English"
+                      },
+                      {
+                          "lang":  "pt-BR",
+                          "path":  "lang/pt-BR.json",
+                          "name":  "Português (Brasil)"
                       }
                   ],
     "compatibility":  {

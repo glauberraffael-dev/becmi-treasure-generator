@@ -1,0 +1,22 @@
+{
+  "BECMI_TG.title": "Gerador de Tesouros BECMI",
+  "BECMI_TG.generate": "Gerar",
+  "BECMI_TG.toChat": "Postar no Chat",
+  "BECMI_TG.createItems": "Criar Itens de Tesouro",
+  "BECMI_TG.giveCoins": "Dar Moedas ao Token Selecionado",
+  "BECMI_TG.type": "Tipo de Tesouro",
+  "BECMI_TG.location": "Local",
+  "BECMI_TG.lair": "Covil",
+  "BECMI_TG.carried": "Carregado",
+  "BECMI_TG.auto": "Automático",
+  "BECMI_TG.averageLevel": "Nível médio do grupo",
+  "BECMI_TG.result": "Resultado",
+  "BECMI_TG.none": "Nenhum",
+  "BECMI_TG.created": "{count} item(ns) de tesouro criado(s).",
+  "BECMI_TG.coinsGiven": "Moedas adicionadas a {name}.",
+  "BECMI_TG.noActor": "Selecione um token ou atribua um personagem ao seu usuário primeiro.",
+  "BECMI_TG.noCoins": "Este tesouro não tem moedas para adicionar.",
+  "BECMI_TG.requires": "O Gerador de Tesouros BECMI exige o sistema BECMI {version} ou superior (encontrado {current}).",
+  "BECMI_TG.settings.whisperGm": "Sussurrar cards para o GM",
+  "BECMI_TG.settings.whisperGmHint": "Quando ativo, os tesouros postados só são visíveis para o GM."
+}

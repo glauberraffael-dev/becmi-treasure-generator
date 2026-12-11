@@ -7,3 +7,5 @@
 .becmi-gen-card { padding:0.25rem; }
 .becmi-gen-card h3 { margin:0 0 0.25rem 0; }
 .becmi-gen-card p { margin:0.2rem 0; }
+.becmi-gen-chat-actions { display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:0.35rem; }
+.becmi-gen-chat-actions button { flex:0 0 auto; }

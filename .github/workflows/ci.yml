@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check module syntax
+        run: |
+          for file in scripts/*.mjs; do
+            node --check "$file"
+          done
+      - name: Check JSON files
+        run: |
+          node -e "for (const file of ['module.json','lang/en.json','lang/pt-BR.json']) { JSON.parse(require('fs').readFileSync(file,'utf8')); console.log('ok', file); }"

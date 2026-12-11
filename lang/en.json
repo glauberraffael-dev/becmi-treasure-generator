@@ -3,6 +3,7 @@
   "BECMI_TG.generate": "Generate",
   "BECMI_TG.toChat": "Post to Chat",
   "BECMI_TG.createItems": "Create Treasure Items",
+  "BECMI_TG.giveCoins": "Give Coins to Selected Token",
   "BECMI_TG.type": "Treasure Type",
   "BECMI_TG.location": "Location",
   "BECMI_TG.lair": "Lair",
@@ -11,5 +12,11 @@
   "BECMI_TG.averageLevel": "Average party level",
   "BECMI_TG.result": "Result",
   "BECMI_TG.none": "None",
-  "BECMI_TG.created": "Created {count} treasure item(s)."
+  "BECMI_TG.created": "Created {count} treasure item(s).",
+  "BECMI_TG.coinsGiven": "Coins added to {name}.",
+  "BECMI_TG.noActor": "Select a token or assign a character to your user first.",
+  "BECMI_TG.noCoins": "This hoard has no coins to add.",
+  "BECMI_TG.requires": "BECMI Treasure Generator requires the BECMI system {version} or newer (found {current}).",
+  "BECMI_TG.settings.whisperGm": "Whisper chat cards to the GM",
+  "BECMI_TG.settings.whisperGmHint": "When enabled, posted treasure is only visible to the GM."
 }
