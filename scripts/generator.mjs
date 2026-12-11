@@ -93,6 +93,6 @@ class BecmiTreasureGeneratorApp extends HandlebarsApplicationMixin(ApplicationV2
 
 export function registerTreasureGenerator(){
   game.becmiGenerators ??= {};
-  game.becmiGenerators.treasure = { open: () => new BecmiTreasureGeneratorApp().render(true), roll: rollTreasureType };
+  game.becmiGenerators.treasure = { open: () => new BecmiTreasureGeneratorApp().render({ force: true }), roll: rollTreasureType };
 }
 
