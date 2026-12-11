@@ -207,12 +207,21 @@ class BecmiTreasureGeneratorApp extends HandlebarsApplicationMixin(ApplicationV2
     if (!this._state.result) await this.constructor.#generate.call(this);
     const created = await createTreasureDocuments(this._state);
     ui.notifications.info(localize("created", { count: created.length }));
+    if (created.length) {
+      this._state.text += `\n${localize("created", { count: created.length })}`;
+      this.render({ force: true });
+    }
   }
 
   static async #coins(){
     if (!this._state.result) await this.constructor.#generate.call(this);
     const actor = selectedActor();
-    if (!actor) { ui.notifications.warn(localize("noActor")); return; }
+    if (!actor) {
+      this._state.text += `\n${localize("noActor")}`;
+      this.render({ force: true });
+      ui.notifications.warn(localize("noActor"));
+      return;
+    }
     const applied = await giveCoinsToActor(actor, coinAmounts(this._state.result));
     if (applied) ui.notifications.info(localize("coinsGiven", { name: actor.name }));
     else ui.notifications.warn(localize("noCoins"));
